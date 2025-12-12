@@ -13,4 +13,4 @@ if (!$conn) {
 }
 echo "Connected successfully";
 ?>
-<li><a href="logout.php">Cerrar sesión</a></li>
+

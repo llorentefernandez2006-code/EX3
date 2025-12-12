@@ -41,4 +41,4 @@ elseif (mysqli_num_rows($result) > 0) {
 // Close connection
 mysqli_close($conn);
 ?>
-<li><a href="logout.php">Cerrar sesión</a></li>
+

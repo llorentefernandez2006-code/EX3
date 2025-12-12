@@ -26,5 +26,3 @@ if (!mysqli_query($conn, $sql)) {
 // Close connection
 mysqli_close($conn);
 ?>
-
-<li><a href="logout.php">Cerrar sesión</a></li>
